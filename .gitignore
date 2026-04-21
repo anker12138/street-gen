@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# uv
+# (uv.lock should be committed)
+
+# Env
+.env
+.env.local
+
+# Project outputs
+data/images/
+data/metadata.jsonl
+data/tasks.jsonl
+logs/
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,62 @@
+# 一级类别 -> 子问题列表，每个子问题生成 samples_per_subcategory 条
+samples_per_subcategory: 10
+
+categories:
+  - name: 交通秩序
+    slug: traffic_order
+    subcategories:
+      - { name: 车辆违停, slug: violating_parking }
+      - { name: 交通事故, slug: traffic_accident }
+      - { name: 机动车侵占非机动车道, slug: occupying_bike_lane }
+      - { name: 交通阻塞, slug: traffic_jam }
+
+  - name: 安全隐患
+    slug: safety_hazard
+    subcategories:
+      - { name: 护栏破损, slug: broken_guardrail }
+      - { name: 井盖缺失, slug: missing_manhole_cover }
+      - { name: 道路塌陷, slug: road_collapse }
+      - { name: 障碍物影响通行, slug: obstacle_blocking }
+      - { name: 临边风险, slug: edge_risk }
+
+  - name: 环境卫生
+    slug: sanitation
+    subcategories:
+      - { name: 垃圾暴露, slug: exposed_garbage }
+      - { name: 乱堆杂物, slug: piled_debris }
+      - { name: 污水外溢, slug: sewage_overflow }
+      - { name: 垃圾桶满溢, slug: overflowing_bin }
+      - { name: 卫生死角, slug: sanitation_blindspot }
+
+  - name: 市容市貌
+    slug: cityscape
+    subcategories:
+      - { name: 店外经营, slug: outdoor_business }
+      - { name: 乱挂横幅, slug: illegal_banner }
+      - { name: 违规广告, slug: illegal_ad }
+      - { name: 乱贴乱画, slug: graffiti_posting }
+      - { name: 占道摆摊, slug: street_stall }
+
+  - name: 施工治理
+    slug: construction
+    subcategories:
+      - { name: 围挡不规范, slug: nonstandard_fence }
+      - { name: 施工占道, slug: construction_occupy_road }
+      - { name: 建筑垃圾堆放, slug: construction_waste }
+      - { name: 警示缺失, slug: missing_warning_sign }
+
+  - name: 公共设施
+    slug: public_facility
+    subcategories:
+      - { name: 路灯损坏, slug: damaged_street_lamp }
+      - { name: 标志牌损坏, slug: damaged_road_sign }
+      - { name: 公交站设施异常, slug: bus_stop_abnormal }
+      - { name: 护栏隔离桩异常, slug: guardrail_bollard_abnormal }
+
+  - name: 绿化与养护
+    slug: greening
+    subcategories:
+      - { name: 树木倒伏, slug: fallen_tree }
+      - { name: 绿化带破损, slug: damaged_green_belt }
+      - { name: 枯死缺株, slug: dead_or_missing_plant }
+      - { name: 枝叶遮挡标识, slug: branch_blocking_sign }
