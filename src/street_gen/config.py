@@ -31,6 +31,9 @@ class Settings(BaseSettings):
     qwen_max_retries: int = Field(3, alias="QWEN_MAX_RETRIES")
     qwen_retry_backoff_seconds: float = Field(2.0, alias="QWEN_RETRY_BACKOFF_SECONDS")
     qwen_min_interval_seconds: float = Field(0.25, alias="QWEN_MIN_INTERVAL_SECONDS")
+    qwen_image_min_interval_seconds: float = Field(3.0, alias="QWEN_IMAGE_MIN_INTERVAL_SECONDS")
+    qwen_image_max_retries: int = Field(5, alias="QWEN_IMAGE_MAX_RETRIES")
+    qwen_image_size: str = Field("1024*768", alias="QWEN_IMAGE_SIZE")
     qwen_concurrency: int = Field(8, alias="QWEN_CONCURRENCY")
 
     qwen_text_model: str = Field("qwen-plus", alias="QWEN_TEXT_MODEL")

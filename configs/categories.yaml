@@ -1,5 +1,5 @@
 # 一级类别 -> 子问题列表，每个子问题生成 samples_per_subcategory 条
-samples_per_subcategory: 10
+samples_per_subcategory: 50
 
 categories:
   - name: 交通秩序

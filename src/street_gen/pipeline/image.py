@@ -19,7 +19,7 @@ def generate_sample_image(
     scene_description: str,
     *,
     model: str | None = None,
-    size: str = "1024*1024",
+    size: str | None = None,
 ) -> Path:
     settings = get_settings()
     dest = settings.images_dir / task.category_slug / f"{task.id}.jpg"
