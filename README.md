@@ -94,3 +94,8 @@ street-gen/
 - **质检不通过**：`qa_result=fail` 的样本保留在 jsonl，统计通过率，不自动删除
 - **断点续跑**：runner 启动时扫描 metadata.jsonl 跳过 status ∈ {ok, error} 的 id
 - **复现**：每条记录写入 `text_model / image_model / review_model / *_prompt_version / seed`
+
+
+
+uv run python scripts/expand_image_paths.py
+uv run python scripts/count_subcategories.py

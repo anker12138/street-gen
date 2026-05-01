@@ -63,11 +63,13 @@ def _process_one(task: SampleTask) -> MetadataRecord:
         record.error = f"{type(e).__name__}: {e}"
         return record
 
-    try:
-        rel = img_path.resolve().relative_to(settings.data_dir.resolve())
-        record.image_path = str(Path("data") / rel)
-    except ValueError:
-        record.image_path = str(img_path)
+    # try:
+    #     rel = img_path.resolve().relative_to(settings.data_dir.resolve())
+    #     record.image_path = str(Path("data") / rel)
+    # except ValueError:
+    #     record.image_path = str(img_path)
+    
+    record.image_path = str(img_path.resolve())
 
     # Step 3: 质检
     try:
